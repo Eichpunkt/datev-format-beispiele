@@ -1,0 +1,2 @@
+# Stapeldateien in Windows-1252 mit CR/LF: Git soll nichts umwandeln.
+*.csv -text
