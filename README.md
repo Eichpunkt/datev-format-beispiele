@@ -1,6 +1,6 @@
 # Beispieldateien im DATEV-Format (EXTF, Buchungsstapel)
 
-Herausgeber: Eichpunkt, https://eichpunkt.de/
+Herausgeber: [Eichpunkt](https://eichpunkt.de/)
 
 Vier kleine Stapeldateien mit erfundenen Daten. Sie eignen sich, um einen Import in einer Testumgebung auszuprobieren, eine eigene Schnittstelle gegen eine Vorlage zu entwickeln oder Prüfregeln an einer Datei mit bekannten Fehlern zu testen.
 
