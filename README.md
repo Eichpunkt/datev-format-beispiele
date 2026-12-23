@@ -12,12 +12,14 @@ Alle Namen, Nummern und Beträge sind erfunden. Beraternummer 1001, Mandantennum
 
 | Datei | Inhalt | Buchungszeilen | Erwartetes Ergebnis in „Buchungsstapel prüfen“ |
 |---|---|---|---|
-| `EXTF_01_kleinster_Stapel.csv` | Eine Rechnung über 595,00 €, eine Zahlung, kein Abzug | 1 | Ohne Fehler |
-| `EXTF_02_Sammelzahlung_Skonto.csv` | Eine Sammelzahlung über 5.718,79 € für drei Rechnungen, je 2 % Skonto | 6 | Ohne Fehler |
-| `EXTF_03_Zahlungsavis.csv` | Zahlungsavis über 12.998,23 €: sechs Rechnungen, vier Skontoabzüge, eine Gutschrift | 11 | Ohne Fehler |
-| `EXTF_04_mit_Fehlern.csv` | Datei 03 mit eingebauten Fehlern (Liste unten) | 12 | 5 Fehler · 3 Hinweise |
+| [`EXTF_01_kleinster_Stapel.csv`](EXTF_01_kleinster_Stapel.csv) | Eine Rechnung über 595,00 €, eine Zahlung, kein Abzug | 1 | Ohne Fehler |
+| [`EXTF_02_Sammelzahlung_Skonto.csv`](EXTF_02_Sammelzahlung_Skonto.csv) | Eine Sammelzahlung über 5.718,79 € für drei Rechnungen, je 2 % Skonto | 6 | Ohne Fehler |
+| [`EXTF_03_Zahlungsavis.csv`](EXTF_03_Zahlungsavis.csv) | Zahlungsavis über 12.998,23 €: sechs Rechnungen, vier Skontoabzüge, eine Gutschrift | 11 | Ohne Fehler |
+| [`EXTF_04_mit_Fehlern.csv`](EXTF_04_mit_Fehlern.csv) | Datei 03 mit eingebauten Fehlern (Liste unten) | 12 | 5 Fehler · 3 Hinweise |
 
 Datei 02 und 03 gleichen Rechnung für Rechnung aus: Jede Zahlung trägt die Rechnungsnummer in Belegfeld 1, jeder Abzug steht in einer eigenen Zeile auf dem Skontokonto, die Gutschrift im Haben. Die Zeilen auf dem Bankkonto ergeben zusammen den Zahlbetrag.
+
+Das Avis hinter Datei 03 rechnet der Beitrag [Zahlungsavis: Bedeutung, Aufbau und der Weg zum Buchungsstapel](https://eichpunkt.de/beitraege/zahlungsavis/) Zeile für Zeile durch: jede Rechnung, jeder Abzug und die Gutschrift mit der Buchungszeile, die daraus entsteht.
 
 ### Eingebaute Fehler in Datei 04
 
